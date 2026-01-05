@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="cahier.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="gauche">
+          <div class="TITRE">
+            <h1>SOURIRES SOLIDAIRES</h1>
+          </div>
+        </div>
+        <div class="logo">
+          <img src="logo.jpg" />
+        </div>
+        <div class="droite">
+          <a href="siteweb.html">Accueil</a>
+          <a href="a_propos.html">À propos</a>
+          <a href="contact.html">Contact</a>
+          <a href="panier.html">Panier</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="titre_papeterie">
+        <h1 style="text-decoration: underline">Papeterie</h1>
+      </div>
+      <section id="produit">
+        <div id="images">
+          <img
+            src="cahier.jpg"
+            alt="cahier bleu, violet, rose, orange de couleur pastel"
+          />
+          <img src="cahier2.jpg" alt="cahier vert pastel" />
+        </div>
+        <div id="description">
+          <h1>Lot de 5 cahiers</h1>
+          <div class="prix">11.99€</div>
+          <p>
+            Un Ensemble de cahiers aux couleurs douces pour écrire, dessiner ou
+            organiser ses idées. Idéal pour les cours ou le travail.
+          </p>
+          <h2>Caractéristiques</h2>
+          <ul>
+            <li>80 pages</li>
+            <li>Couleurs pastel variées</li>
+            <li>Format A5 pratique</li>
+          </ul>
+          <form>
+            <label for="quantite">Quantité :</label>
+            <input
+              type="number"
+              id="quantite"
+              name="quantite"
+              min="1"
+              value="1"
+            />
+            <a href="panier.html"
+              ><button type="button">Ajouter au panier</button></a
+            >
+          </form>
+
+          <section id="similaires">
+            <h3 style="text-decoration: underline">Produits similaires</h3>
+            <div class="produit_similaire">
+              <div class="similaire">
+                <img
+                  src="produit_same_cahier1.png"
+                  alt="cahier bleu, rouge, jaune et vert"
+                />
+                <div class="nom">Lot de 4 cahiers</div>
+                <div class="prix">10.00€</div>
+              </div>
+              <div>
+                <img
+                  src="produit_same_cahier2.png"
+                  alt="cahier rouge avec spirale"
+                />
+                <div class="nom">Cahier rouge</div>
+                <div class="prix">8.99€</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <div class="reseaux">
+          <a href="page404.html"><img src="insta.jpg" /></a>
+          <a href="page404.html"><img src="twitter.png" /></a>
+        </div>
+      </section>
+
+      <section class="infos">
+        <p>&copy; 2025 SOURIRES SOLIDAIRES - Fait par Monica RANGANADANE</p>
+        <p>-Chaque achat contient un sourire-</p>
+      </section>
+    </footer>
+  </body>
+</html>

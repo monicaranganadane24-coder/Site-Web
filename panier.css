@@ -1,0 +1,270 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-weight: 500;
+  font-style: normal;
+  background-color: aliceblue;
+}
+
+footer {
+  border: 1px solid rgb(213, 172, 255);
+  background: #ddd6e6;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+}
+
+header {
+  background-color: #fff;
+}
+
+nav {
+  border: 1px solid rgb(213, 172, 255);
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30px;
+  background: #ddd6e6;
+}
+
+.gauche {
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+}
+
+.droite {
+  grid-auto-flow: column;
+  display: grid;
+  gap: 50px;
+  font-size: 23px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.TITRE {
+  text-align: left;
+  font-family: "Story Script";
+  font-size: 20px;
+  color: rgb(88, 20, 137);
+}
+
+.reseaux img {
+  flex-direction: column;
+  height: 4%;
+  width: 4%;
+  gap: 20px;
+}
+
+.infos {
+  font-size: 22px;
+}
+
+.product {
+  border: 1px solid grey;
+  padding: 10px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+h2 {
+  color: rgb(55, 14, 84);
+  font-size: 50px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.formulaire {
+  font-size: 200%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4%;
+  margin-right: 30%;
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+}
+
+.taille {
+  font-size: 150%;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 475px) {
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+  nav {
+    border: 1px solid rgb(213, 172, 255);
+    width: 1323px;
+  }
+
+  footer {
+    width: 100%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    left: 0;
+    bottom: 0;
+    position: fixed;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .TITRE {
+    font-size: 17px;
+  }
+
+  main {
+    gap: 90%;
+  }
+
+  h2 {
+    color: rgb(55, 14, 84);
+    font-size: 50px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+  }
+
+  .formulaire {
+    font-size: 200%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20%;
+    margin-right: 30%;
+  }
+
+  .reseaux img {
+    flex-direction: column;
+    height: 4%;
+    width: 4%;
+    gap: 15px;
+  }
+
+  .infos {
+    font-size: 25px;
+  }
+}
+
+@media (min-width: 475px) and (max-width: 1024px) {
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+  nav {
+    border: 1px solid rgb(213, 172, 255);
+    width: 2370px;
+  }
+
+  footer {
+    width: 100%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    left: 0;
+    bottom: 0;
+    position: fixed;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .TITRE {
+    font-size: 17px;
+  }
+
+  main {
+    gap: 50%;
+  }
+
+  h2 {
+    color: rgb(55, 14, 84);
+    font-size: 50px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+  }
+
+  .formulaire {
+    font-size: 200%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5%;
+  }
+
+  .reseaux img {
+    flex-direction: column;
+    height: 2%;
+    width: 2%;
+    gap: 15px;
+  }
+
+  .infos {
+    font-size: 25px;
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 2560px) {
+  footer {
+    width: 100%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    margin-top: 5%;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+  }
+}

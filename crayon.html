@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="crayon.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="gauche">
+          <div class="TITRE">
+            <h1>SOURIRES SOLIDAIRES</h1>
+          </div>
+        </div>
+        <div class="logo">
+          <img src="logo.jpg" />
+        </div>
+        <div class="droite">
+          <a href="siteweb.html">Accueil</a>
+          <a href="a_propos.html">À propos</a>
+          <a href="contact.html">Contact</a>
+          <a href="panier.html">Panier</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="titre_papeterie">
+        <h1 style="text-decoration: underline">Papeterie</h1>
+      </div>
+      <section id="produit">
+        <div id="images">
+          <img
+            src="crayon.webp"
+            alt="crayon qui aide à écrire de toutes les couleurs"
+          />
+          <img
+            src="crayon2.webp"
+            alt="stylo qui aide à écrire de toutes les couleurs"
+          />
+        </div>
+        <div id="description">
+          <h1>Crayon à aide enfant</h1>
+          <div class="prix">2.99€</div>
+          <p>
+            Un crayon simple et solidaire, conçu pour aider les enfants en
+            difficulté à écrire. Les embouts colorés apportent une touche
+            amusante.
+          </p>
+          <h2>Caractéristiques</h2>
+          <ul>
+            <li>Bois issu de forêts</li>
+            <li>Mine graphite HB de qualité</li>
+            <li>Embout de plusieurs couleurs</li>
+          </ul>
+          <form>
+            <label for="quantite">Quantité :</label>
+            <input
+              type="number"
+              id="quantite"
+              name="quantite"
+              min="1"
+              value="1"
+            />
+            <a href="panier.html"
+              ><button type="button">Ajouter au panier</button></a
+            >
+          </form>
+
+          <section id="similaires">
+            <h3 style="text-decoration: underline">Produits similaires</h3>
+            <div class="produit_similaire">
+              <div class="similaire">
+                <img
+                  src="produit_same_crayon1.png"
+                  alt="crayon qui aide à écrire de toutes les couleurs"
+                />
+                <div class="nom">Stylo à aide</div>
+                <div class="prix">1.00€</div>
+              </div>
+              <div>
+                <img src="produit_same_crayon2.png" alt="crayon de couleur" />
+                <div class="nom">Crayon de couleur</div>
+                <div class="prix">2.99€</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <div class="reseaux">
+          <a href="page404.html"><img src="insta.jpg" /></a>
+          <a href="page404.html"><img src="twitter.png" /></a>
+        </div>
+      </section>
+
+      <section class="infos">
+        <p>&copy; 2025 SOURIRES SOLIDAIRES - Fait par Monica RANGANADANE</p>
+        <p>-Chaque achat contient un sourire-</p>
+      </section>
+    </footer>
+  </body>
+</html>

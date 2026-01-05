@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+* {
+  background-color: rgb(161, 152, 202);
+}
+
+h1 {
+  font-size: 400%;
+  color: rgba(68, 10, 10, 0.975);
+}
+
+h2 {
+  font-size: 200%;
+}
+
+p {
+  font-size: 150%;
+  color: rgb(218, 219, 222);
+}
+
+
+.image404 img{
+  height: 10%;
+  width: 10%;
+}

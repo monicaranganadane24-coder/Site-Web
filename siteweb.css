@@ -1,0 +1,418 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: aliceblue;
+}
+
+footer {
+  border: 1px solid rgb(213, 172, 255);
+  background: #ddd6e6;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+}
+
+header {
+  background-color: #fff;
+}
+
+nav {
+  border: 1px solid rgb(213, 172, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ddd6e6;
+}
+
+.droite {
+  grid-auto-flow: column;
+  display: grid;
+  gap: 50px;
+  font-size: 23px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+}
+
+.logo img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.TITRE {
+  text-align: left;
+  font-family: "Story Script";
+  font-size: 20px;
+  color: rgb(88, 20, 137);
+}
+/*debut*/
+
+.hero {
+  position: relative;
+  font-size: 30px;
+}
+
+.hero-content {
+  position: absolute;
+  top: 20px;
+  align-items: center;
+  color: rgb(17, 47, 105);
+  text-align: center;
+  width: 100%;
+}
+
+.hero-img {
+  width: 60%;
+  max-width: 900px;
+  height: 60%;
+  display: block;
+  border-radius: 20px;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+.produit_titre h2 {
+  text-align: center;
+  font-family: sans-serif;
+  font-style: italic;
+  margin-top: 5%;
+  margin-bottom: 5%;
+  font-size: 300%;
+  color: rgb(43, 65, 110);
+}
+
+.produit {
+  display: flex;
+  justify-content: center;
+}
+
+.taille {
+  width: 30%;
+  height: 30%;
+  text-align: center;
+}
+
+.taille img {
+  object-fit: cover;
+  width: 40%;
+  height: 40%;
+}
+
+.nom_prix {
+  text-align: center;
+}
+
+.categorie {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-top: 60px;
+  font-size: 45px;
+  text-align: center;
+}
+
+.categorie img {
+  display: flex;
+  width: 40%;
+  margin-top: 10%;
+  margin-left: 30%;
+}
+
+.categorie_titre {
+  text-align: center;
+  font-family: sans-serif;
+  font-style: italic;
+  margin-top: 7%;
+  margin-bottom: 1%;
+  font-size: 200%;
+  color: rgb(35, 35, 86);
+}
+
+/*fin*/
+
+.reseaux img {
+  flex-direction: column;
+  height: 4%;
+  width: 4%;
+  gap: 20px;
+}
+
+.infos {
+  font-size: 22px;
+}
+
+@media (max-width: 475px) {
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+  nav {
+    border: 1px solid rgb(213, 172, 255);
+    width: 1323px;
+  }
+
+  footer {
+    width: 310%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    left: 0;
+    bottom: 0;
+    position: fixed;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .TITRE {
+    font-size: 17px;
+  }
+
+  .hero-img {
+    width: 310%;
+    max-width: 1000%;
+  }
+
+  .hero-content {
+    width: 300%;
+  }
+
+  .produit_titre h2 {
+    text-align: left;
+    font-size: 200%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+  }
+
+  .h2 {
+    font-weight: 50%;
+  }
+
+  .categorie {
+    display: flex;
+
+    justify-content: center;
+    gap: 100px;
+    margin-top: 60px;
+    font-size: 30px;
+    text-align: center;
+    margin-left: 150%;
+  }
+
+  .categorie img {
+    display: flex;
+    width: 60%;
+    height: 60%;
+    margin-top: 10%;
+    margin-left: 200%;
+    margin-left: 20%;
+  }
+  .categorie_titre {
+    text-align: center;
+    font-family: sans-serif;
+    font-style: italic;
+    margin-top: 7%;
+    margin-bottom: 1%;
+    font-size: 180%;
+    color: rgb(35, 35, 86);
+  }
+
+  .taille {
+    margin-left: 50%;
+    width: 50%;
+    height: 50%;
+    text-align: center;
+    font-size: 80%;
+  }
+
+  .taille img {
+    object-fit: cover;
+    width: 200%;
+    height: 250%;
+  }
+
+  .nom_prix {
+    font-size: 10%;
+  }
+  .produit {
+    justify-content: space-evenly;
+  }
+
+  .reseaux img {
+    flex-direction: column;
+    height: 1%;
+    width: 1%;
+    gap: 15px;
+  }
+
+  .infos {
+    font-size: 25px;
+  }
+}
+
+@media (min-width: 475px) and (max-width: 1024px) {
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+  nav {
+    border: 1px solid rgb(213, 172, 255);
+    width: 2370px;
+  }
+
+  footer {
+    width: 310%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    left: 0;
+    bottom: 0;
+    position: relative;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .TITRE {
+    font-size: 17px;
+  }
+
+  .hero-img {
+    width: 310%;
+    max-width: 1000%;
+  }
+
+  .hero-content {
+    width: 300%;
+  }
+
+  .produit_titre {
+    font-size: 120%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+  }
+
+  .produit {
+    display: flex;
+    gap: 10%;
+  }
+
+  .taille {
+    width: 30%;
+    height: 30%;
+    text-align: center;
+    gap: 10%;
+  }
+
+  .taille img {
+    margin-left: 10%;
+    gap: 10%;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+  }
+
+  .categorie {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    font-size: 45px;
+    text-align: center;
+    margin-right: -200%;
+  }
+
+  .categorie img {
+    display: flex;
+    width: 40%;
+    margin-top: 10%;
+    margin-right: 30%;
+  }
+
+  .categorie_titre {
+    text-align: center;
+    font-family: sans-serif;
+    font-style: italic;
+    margin-top: 7%;
+    margin-bottom: 1%;
+    font-size: 200%;
+    color: rgb(35, 35, 86);
+  }
+
+  .reseaux img {
+    flex-direction: column;
+    height: 2%;
+    width: 2%;
+    gap: 15px;
+  }
+
+  .infos {
+    font-size: 25px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1200px) {
+  nav {
+    border: 1px solid rgb(213, 172, 255);
+    width: 3150px;
+  }
+
+  footer {
+    width: 310%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    margin-top: 5%;
+    bottom: 0;
+    left: 0;
+    position: relative;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 2560px) {
+  footer {
+    width: 100%;
+    border: 1px solid rgb(213, 172, 255);
+    background: #ddd6e6;
+    margin-top: 5%;
+    bottom: 0;
+    left: 0;
+    position: relative;
+  }
+}
